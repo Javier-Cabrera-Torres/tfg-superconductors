@@ -4,7 +4,7 @@
 
 Code used for the numerical analysis in my Bachelor's thesis in Physics at the Universitat de València, *Room-Temperature Superconductors?* (graded 9/10), supervised by Prof. Daniel Jorge Errandonea Ponce.
 
-![BCS gap versus temperature](figures/bcs_gap.png)
+![BCS gap versus temperature](Gap_ecuation.png)
 
 *Numerical solution of the finite-temperature BCS gap equation (red) compared with the analytic approximation Δ(T)/Δ(0) ≈ 1.74 √(1 − T/Tc) near Tc (blue, dashed).*
 
