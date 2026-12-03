@@ -1,8 +1,6 @@
-%matplotlib inline
 import matplotlib.pyplot as plt
 import numpy as np
 from scipy.integrate import quad
-from IPython.display import display
 
 # Parámetros (kB = 1, Delta(0) = 1)
 kB = 1.0
@@ -75,5 +73,5 @@ ax.legend(loc='upper right', fontsize=10.5, framealpha=0.95,
 plt.tight_layout()
 plt.savefig('bcs_gap.pdf', bbox_inches='tight', dpi=300)
 plt.savefig('bcs_gap.png', bbox_inches='tight', dpi=300)
-display(fig)
+plt.show()
 plt.close(fig)
