@@ -1,32 +1,28 @@
 # tfg-superconductors
 
-**English** · [Español](#español)
+Code used for the numerical analysis of my Bachelor's thesis in Physics at the Universitat de València.
 
-Code used for the numerical analysis in my Bachelor's thesis in Physics at the Universitat de València, *Room-Temperature Superconductors?* (graded 9/10), supervised by Prof. Daniel Jorge Errandonea Ponce.
+**Title:** Room-temperature superconductors?
+
+**Author:** Javier Cabrera Torres.
+
+**Supervisor:** Daniel Jorge Errandonea Ponce.
 
 ![BCS gap versus temperature](Gap_ecuation.png)
 
-*Numerical solution of the finite-temperature BCS gap equation (red) compared with the analytic approximation Δ(T)/Δ(0) ≈ 1.74 √(1 − T/Tc) near Tc (blue, dashed).*
-
 ## Contents
 
-| File | What it does | Language |
-| --- | --- | --- |
-| `bcs_gap.py` | Solves the finite-temperature BCS gap equation in reduced variables, using bisection to find the root and numerical integration (SciPy `quad`) at each step. Saves the plot above as `bcs_gap.png` and `bcs_gap.pdf`. | Python |
-| `penetracion_campo.m` | Plots how an external field decays inside a rectangular superconducting wire, F(x) = F₀ cosh(x/λ) / cosh(a/λ), showing the London penetration depth λ. | MATLAB |
+- `bcs_gap.py`: Numerical solution of the BCS gap equation at finite temperature using the bisection method (Python, SciPy). It compares the result with the analytic approximation near Tc and saves the plot.
+- `penetracion_campo.m`: Visualization of how the electromagnetic field decays inside a rectangular superconducting wire (MATLAB).
 
-## How to run
+## Requirements
 
-```bash
-pip install numpy scipy matplotlib
-python bcs_gap.py
-```
-
-For the MATLAB script, open `penetracion_campo.m` in MATLAB and run it.
+- Python 3 with NumPy, SciPy and Matplotlib (for bcs_gap.py). Run it with `python bcs_gap.py`.
+- MATLAB (for penetracion_campo.m).
 
 ---
 
-## Español
+# Español
 
 Código utilizado para el análisis numérico de mi Trabajo de Fin de Grado en Física en la Universitat de València.
 
@@ -36,12 +32,12 @@ Código utilizado para el análisis numérico de mi Trabajo de Fin de Grado en F
 
 **Tutor:** Daniel Jorge Errandonea Ponce.
 
-### Contenido
+## Contenido
 
 - `bcs_gap.py`: Resolución numérica de la ecuación del gap BCS a temperatura finita mediante el método de bisección (Python, SciPy).
 - `penetracion_campo.m`: Visualización del decaimiento del campo electromagnético en un cable superconductor rectangular (MATLAB).
 
-### Requisitos
+## Requisitos
 
 - Python 3 con NumPy, SciPy y Matplotlib (para el script de bcs_gap).
 - MATLAB (para el script de penetración de campos).
